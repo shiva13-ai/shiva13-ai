@@ -2,7 +2,7 @@
 
 I'm a third-year B.E. Information Technology student at Vasavi College of Engineering, Hyderabad (lateral entry, graduating in 2028). I work across machine learning, full-stack web development and IoT, and most of what's here started as a hackathon, a course project or an assignment.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/tupakula-siva-shankar) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tupakulashiva13@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shiva._.1255)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/tupakula-siva-shankar) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tupakulashiva13@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shiva._.1255_)
 
 ## What I work with
 
